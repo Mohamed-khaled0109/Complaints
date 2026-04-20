@@ -1,0 +1,85 @@
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.deps.json
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.runtimeconfig.json
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.dll
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.pdb
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.dll
+D:\c sharp prog\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.pdb
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.AssemblyReference.cache
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfoInputs.cache
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfo.cs
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.CoreCompileInputs.cache
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Ap.FBB5B001.Up2Date
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.dll
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\refint\Bekom.Application.dll
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.pdb
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.genruntimeconfig.cache
+D:\c sharp prog\BekomProject\Bekom.Application\obj\Debug\net8.0\ref\Bekom.Application.dll
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.deps.json
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.runtimeconfig.json
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.dll
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.pdb
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.dll
+D:\C# Project\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.pdb
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.AssemblyReference.cache
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfoInputs.cache
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfo.cs
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.CoreCompileInputs.cache
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Ap.FBB5B001.Up2Date
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.dll
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\refint\Bekom.Application.dll
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.pdb
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.genruntimeconfig.cache
+D:\C# Project\BekomProject\Bekom.Application\obj\Debug\net8.0\ref\Bekom.Application.dll
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.deps.json
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.runtimeconfig.json
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.dll
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.pdb
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.dll
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.pdb
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.AssemblyReference.cache
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfoInputs.cache
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfo.cs
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.CoreCompileInputs.cache
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Ap.FBB5B001.Up2Date
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.dll
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\refint\Bekom.Application.dll
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.pdb
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.genruntimeconfig.cache
+D:\c sharp prog\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\ref\Bekom.Application.dll
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.deps.json
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.runtimeconfig.json
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.dll
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.pdb
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.dll
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.pdb
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.AssemblyReference.cache
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfoInputs.cache
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfo.cs
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.CoreCompileInputs.cache
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Ap.FBB5B001.Up2Date
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.dll
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\refint\Bekom.Application.dll
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.pdb
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.genruntimeconfig.cache
+D:\C# Project\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\ref\Bekom.Application.dll
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.AssemblyReference.cache
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfoInputs.cache
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.AssemblyInfo.cs
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.csproj.CoreCompileInputs.cache
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.dll
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\refint\Bekom.Application.dll
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.pdb
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.deps.json
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.runtimeconfig.json
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.dll
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Application.pdb
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.dll
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\bin\Debug\net8.0\Bekom.Domain.pdb
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Ap.FBB5B001.Up2Date
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\Bekom.Application.genruntimeconfig.cache
+E:\BekomProject (3)\BekomProject\BekomProject\Bekom.Application\obj\Debug\net8.0\ref\Bekom.Application.dll
